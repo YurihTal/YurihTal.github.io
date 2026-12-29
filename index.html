@@ -383,12 +383,139 @@
         <header class="section-head" data-reveal>
           <span class="code-label">N50 Systems</span>
           <h2 id="sw-title">Software I've built.</h2>
-          <p>Local-first AI, multi-model review and product-grade front ends, built with real engineering process: ADRs, milestone gates and threat models.</p>
+          <p>AI assistants, DevOps learning tools and product-grade web apps, built with real engineering process: ADRs, milestone gates, automated tests and threat models.</p>
         </header>
 
         <article class="system system--flagship" data-reveal>
           <div class="system__copy">
-            <span class="part__tool mono">Flagship · v2.8.1</span>
+            <span class="part__tool mono">Flagship · v2.0 alpha · Linux</span>
+            <h3>JARVIS 2.0</h3>
+            <p class="system__pitch">AI command center for the desktop: every task, contact, plan and AI provider on one screen, with an emergency stop.</p>
+            <ul class="system__points">
+              <li><strong>Command center:</strong> live CPU, memory, disk and network health, schedule, alerts and AI provider status on one screen</li>
+              <li><strong>Emergency controls:</strong> Emergency Stop halts turns, speech, automations and connections; Take Control limits the assistant to reading</li>
+              <li><strong>Multi-provider AI:</strong> Claude, Groq, Gemini, Mistral, NVIDIA or local Ollama, with fallback and a monthly budget</li>
+              <li><strong>Safe tool use:</strong> approval cards show the exact change, every action is logged and changes can be undone</li>
+              <li><strong>Life Planner built in:</strong> goals, habits, routines and a weekly timeline next to tasks, contacts and deals</li>
+              <li><strong>Engineering:</strong> 88 architecture decision records, a threat model and 4,200+ automated tests, built on the ECHO core</li>
+            </ul>
+            <dl class="system__stats">
+              <div><dt>Tests</dt><dd class="mono">4,200+</dd></div>
+              <div><dt>ADRs</dt><dd class="mono">88</dd></div>
+              <div><dt>Stage</dt><dd class="mono">Alpha</dd></div>
+            </dl>
+            <ul class="chips" role="list"><li class="chip">Rust · Tauri 2</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Python 3.12</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">MCP</li><li class="chip">Playwright</li></ul>
+            <p><a class="btn btn--primary" href="https://github.com/YurihTal/jarvis-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of JARVIS 2.0 (opens in a new tab)</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a></p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source type="image/webp" srcset="img/jarvis-2.0-command-center-800.webp 800w, img/jarvis-2.0-command-center-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
+              <img src="img/jarvis-2.0-command-center-800.jpg" width="800" height="450" loading="lazy" decoding="async" alt="JARVIS command center: system health, schedule and alerts on the left, a glowing AI core in the middle, tasks, AI provider status and an emergency stop on the right." />
+            </picture>
+            <figcaption class="mono">JARVIS 2.0 · SAMPLE DATA</figcaption>
+          </figure>
+        </article>
+
+        <article class="system system--flagship system--site" data-reveal>
+          <div class="system__copy">
+            <span class="part__tool mono">Desktop app · 6 certification exams</span>
+            <h3>DevOps Cert Prep</h3>
+            <p class="system__pitch">Study app for AWS, Kubernetes and Terraform exams, with auto-graded labs on real clusters.</p>
+            <ul class="system__points">
+              <li><strong>Six certification exams:</strong> AWS Solutions Architect, CloudOps and DevOps Professional, CKAD, CKA and Terraform, scored against the official exam guides</li>
+              <li><strong>Auto-graded labs:</strong> 86 scenarios on real tools: kind clusters, Multipass VMs and LocalStack</li>
+              <li><strong>Spaced repetition:</strong> FSRS scheduling over 2,700+ flashcards, questions, scenarios and command drills</li>
+              <li><strong>Mock exams:</strong> timed and scored by domain, including performance-based Kubernetes exams</li>
+              <li><strong>CI/CD:</strong> GitHub Actions runs linting, type checks, tests and content validation</li>
+            </ul>
+            <dl class="system__stats">
+              <div><dt>Labs</dt><dd class="mono">86</dd></div>
+              <div><dt>Items</dt><dd class="mono">2,700+</dd></div>
+              <div><dt>Exams</dt><dd class="mono">6</dd></div>
+            </dl>
+            <ul class="chips" role="list"><li class="chip">Electron</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">SQLite</li><li class="chip">Docker</li><li class="chip">kind</li><li class="chip">Terraform</li><li class="chip">LocalStack</li><li class="chip">GitHub Actions</li></ul>
+            <p><a class="btn btn--primary" href="https://github.com/YurihTal/devops-cert-prep-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of DevOps Cert Prep (opens in a new tab)</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a></p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source type="image/webp" srcset="img/devops-cert-prep-dashboard-800.webp 800w, img/devops-cert-prep-dashboard-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
+              <img src="img/devops-cert-prep-dashboard-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="DevOps Cert Prep dashboard: course progress for each certification and readiness by exam domain." />
+            </picture>
+            <figcaption class="mono">DEVOPS CERT PREP · SAMPLE DATA</figcaption>
+          </figure>
+        </article>
+
+        <article class="system system--flagship system--site" data-reveal>
+          <div class="system__copy">
+            <span class="part__tool mono">Local web app · v0.9 preview</span>
+            <h3>Runlevel</h3>
+            <p class="system__pitch">Private learning platform for IT, DevOps and software, with terminal labs, outage drills and an AI tutor that runs at home.</p>
+            <ul class="system__points">
+              <li><strong>Incident Lab:</strong> 14 simulated incidents (bad deploys, expired certificates, full disks) with metrics, logs and blameless postmortems</li>
+              <li><strong>Terminal labs:</strong> 600+ labs started, checked and submitted from the command line</li>
+              <li><strong>Career paths:</strong> ordered course paths for jobs such as DevOps Engineer, with time estimates</li>
+              <li><strong>In-browser exercises:</strong> Python, JavaScript and SQL run locally through WebAssembly</li>
+              <li><strong>Private AI tutor:</strong> hints before answers, on a self-hosted Ollama model</li>
+              <li><strong>CI:</strong> GitHub Actions checks content, exercise solutions and tests</li>
+            </ul>
+            <dl class="system__stats">
+              <div><dt>Labs</dt><dd class="mono">600+</dd></div>
+              <div><dt>Courses</dt><dd class="mono">200</dd></div>
+              <div><dt>Incidents</dt><dd class="mono">14</dd></div>
+            </dl>
+            <ul class="chips" role="list"><li class="chip">Node.js</li><li class="chip">JavaScript</li><li class="chip">SQLite</li><li class="chip">Pyodide</li><li class="chip">Ollama</li><li class="chip">Mermaid</li><li class="chip">GitHub Actions</li></ul>
+            <p><a class="btn btn--primary" href="https://github.com/YurihTal/runlevel-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of Runlevel (opens in a new tab)</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a></p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source type="image/webp" srcset="img/runlevel-incident-lab-800.webp 800w, img/runlevel-incident-lab-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
+              <img src="img/runlevel-incident-lab-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="Runlevel Incident Lab: a SEV2 alert after a deploy, error rate and latency charts, and buttons to investigate, mitigate and communicate." />
+            </picture>
+            <figcaption class="mono">RUNLEVEL · SAMPLE DATA</figcaption>
+          </figure>
+        </article>
+
+        <article class="system system--flagship system--site" data-reveal>
+          <div class="system__copy">
+            <span class="part__tool mono">Web app + phone · Canada</span>
+            <h3>Money Planner</h3>
+            <p class="system__pitch">Household budgeting and planning for couples, where each person keeps control of what they share.</p>
+            <ul class="system__points">
+              <li><strong>Privacy between partners:</strong> sharing rules enforced in PostgreSQL with row-level security, not only in the interface</li>
+              <li><strong>Accurate money:</strong> integer cents throughout; transfers and card payments never count as spending</li>
+              <li><strong>Planning:</strong> 90-day cash forecast, goals, debt payoff and Canadian registered accounts</li>
+              <li><strong>Bank imports:</strong> CSV, OFX and QFX files with duplicate detection</li>
+              <li><strong>Offline-ready:</strong> installable on a phone; entries made offline sync once</li>
+              <li><strong>Engineering:</strong> 1,000+ automated tests, sign-in with two-factor codes, and scripted backup and restore tests</li>
+            </ul>
+            <dl class="system__stats">
+              <div><dt>Tests</dt><dd class="mono">1,000+</dd></div>
+              <div><dt>ADRs</dt><dd class="mono">18</dd></div>
+              <div><dt>Stage</dt><dd class="mono">Trial</dd></div>
+            </dl>
+            <ul class="chips" role="list"><li class="chip">React 19</li><li class="chip">TypeScript</li><li class="chip">Fastify</li><li class="chip">PostgreSQL 16</li><li class="chip">Row-level security</li><li class="chip">PWA</li><li class="chip">Docker</li><li class="chip">Playwright</li></ul>
+            <p><a class="btn btn--primary" href="https://github.com/YurihTal/money-planner-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of Money Planner (opens in a new tab)</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a></p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source type="image/webp" srcset="img/money-planner-home-800.webp 800w, img/money-planner-home-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
+              <img src="img/money-planner-home-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="Money Planner home: safe to spend, spending this month against last month, upcoming bills and accounts." />
+            </picture>
+            <figcaption class="mono">MONEY PLANNER · SAMPLE DATA</figcaption>
+          </figure>
+        </article>
+
+        <article class="system system--flagship system--site" data-reveal>
+          <div class="system__copy">
+            <span class="part__tool mono">Desktop app · v2.9.0</span>
             <h3>ECHO</h3>
             <p class="system__pitch">Local-first AI desktop assistant with agentic tool use, on-device voice and retrieval-augmented search.</p>
             <ul class="system__points">
@@ -521,7 +648,7 @@
           <section class="tool" data-reveal aria-labelledby="t4"><h3 id="t4"><span class="mono">T04</span>Quality &amp; GD&amp;T</h3>
             <ul class="chips" role="list"><li class="chip">ASME Y14.5</li><li class="chip">MMC / LMC</li><li class="chip">Bonus tolerance</li><li class="chip">First article inspection</li><li class="chip">In-process inspection</li><li class="chip">Calibration logs</li><li class="chip">NCRs</li></ul></section>
           <section class="tool tool--wide" data-reveal aria-labelledby="t5"><h3 id="t5"><span class="mono">T05</span>Software &amp; AI</h3>
-            <ul class="chips" role="list"><li class="chip">Python</li><li class="chip">TypeScript</li><li class="chip">JavaScript</li><li class="chip">Rust (Tauri 2)</li><li class="chip">React</li><li class="chip">Next.js</li><li class="chip">Node.js</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">Prisma</li><li class="chip">Tailwind</li><li class="chip">Vite</li><li class="chip">Git</li><li class="chip">REST / WebSocket</li><li class="chip">LLM integration</li><li class="chip">MCP</li><li class="chip">RAG</li><li class="chip">Local speech AI</li><li class="chip">Multi-agent orchestration</li><li class="chip">AI security</li><li class="chip">ML on machining data</li></ul></section>
+            <ul class="chips" role="list"><li class="chip">Python</li><li class="chip">TypeScript</li><li class="chip">JavaScript</li><li class="chip">Rust (Tauri 2)</li><li class="chip">React</li><li class="chip">Next.js</li><li class="chip">Node.js</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">Prisma</li><li class="chip">Tailwind</li><li class="chip">Vite</li><li class="chip">Git</li><li class="chip">GitHub Actions</li><li class="chip">Docker</li><li class="chip">PostgreSQL</li><li class="chip">Linux</li><li class="chip">REST / WebSocket</li><li class="chip">LLM integration</li><li class="chip">MCP</li><li class="chip">RAG</li><li class="chip">Local speech AI</li><li class="chip">Multi-agent orchestration</li><li class="chip">AI security</li><li class="chip">ML on machining data</li></ul></section>
           <section class="tool" data-reveal aria-labelledby="t6"><h3 id="t6"><span class="mono">T06</span>Additive &amp; Prototyping</h3>
             <ul class="chips" role="list"><li class="chip">FDM</li><li class="chip">Resin (MSLA)</li><li class="chip">STL repair</li><li class="chip">Slicer config</li><li class="chip">Jigs &amp; fixtures</li><li class="chip">Fit-check parts</li></ul></section>
           <section class="tool" data-reveal aria-labelledby="t7"><h3 id="t7"><span class="mono">T07</span>Business &amp; Operations</h3>
