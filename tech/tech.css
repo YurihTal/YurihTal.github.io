@@ -241,10 +241,11 @@ main > section { overflow-x: clip; }
 .motion .screens { transform-origin: 50% 100%; transform: perspective(1600px) rotateX(calc((1 - var(--t, 1)) * 46deg)) scale(calc(.76 + var(--t, 1) * .24)); opacity: calc(.2 + var(--t, 1) * .8); }
 .motion .shots { translate: calc((1 - var(--t, 1)) * -160px * var(--far)); opacity: var(--t, 1); }
 .pinned #jarvis { padding-top: 0; }
-.pinned .stage { height: calc(100vh - var(--bar) + 260vh); }
+.pinned .stage { height: calc(100vh - var(--bar) + 325vh); }
 .pinned .pin { position: sticky; top: var(--bar); height: calc(100vh - var(--bar)); display: flex; flex-direction: column; justify-content: center; }
 .pinned .pin .wrap { display: flex; flex-direction: column; }
 .pinned .pin .top { margin-bottom: 24px; opacity: var(--t, 1); translate: 0 calc((1 - var(--t, 1)) * 70px); }
+@media (max-height: 760px) { .pinned .shots button { padding-block: 6px; } .pinned .shots button span { font-size: 14px; } }
 .pinned .screens { position: relative; aspect-ratio: 16 / 9; width: min(100%, calc((100vh - var(--bar) - 260px) * 16 / 9)); clip-path: inset(-60px -36px -36px); }
 .pinned .screens figure {
   --in: clamp(0, calc(var(--d, 0) + 1), 1);
