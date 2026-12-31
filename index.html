@@ -1,749 +1,115 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yuri Hlebanja — CNC Programmer · CAD/CAM · AI-Driven Manufacturing</title>
-  <meta name="description" content="5-axis CNC programmer and CAD/CAM designer in Toronto who builds AI software for manufacturing. Mastercam, SolidWorks, Inventor, GD&amp;T — and Python, TypeScript, Rust." />
-  <meta property="og:type" content="website" />
+  <title>Yuri Hlebanja</title>
+  <meta name="description" content="Yuri Hlebanja, Toronto. About me, key skills, education, certifications and how to reach me." />
+  <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://yurihtal.github.io/" />
-  <meta property="og:title" content="Yuri Hlebanja · AI Software Development + CNC / CAD / CAM" />
-  <meta property="og:description" content="AI assistants, agents and business apps, plus Mastercam programming and SolidWorks, Inventor and AutoCAD design. Toronto, remote across Canada." />
-  <meta property="og:image" content="https://yurihtal.github.io/img/og-portfolio.jpg" />
+  <meta property="og:title" content="Yuri Hlebanja" />
+  <meta property="og:description" content="About me, key skills, education, certifications and how to reach me." />
+  <meta property="og:image" content="https://yurihtal.github.io/img/og-home.jpg" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="627" />
-  <meta property="og:image:alt" content="AI Software Development plus CNC, CAD and CAM Technology: services by Yuri Hlebanja." />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Yuri Hlebanja above a drawing of the Toronto skyline and lake." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="color-scheme" content="dark light" />
-  <meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)" />
-  <meta name="theme-color" content="#F4F5F2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#F7C59B" />
   <link rel="canonical" href="https://yurihtal.github.io/" />
-
-  <!-- Theme: set before first paint to avoid a flash of the wrong theme -->
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (t !== 'light' && t !== 'dark') {
-        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      }
-      var d = document.documentElement;
-      d.setAttribute('data-theme', t);
-      // Motion opt-in: only when allowed. If motion.js never reports ready, show everything.
-      if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-        d.classList.add('js-motion');
-        setTimeout(function () { if (!d.classList.contains('motion-ready')) d.classList.remove('js-motion'); }, 2500);
-      }
-    })();
-  </script>
-
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317364F'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='white'%3EYH%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" />
-  <link rel="stylesheet" href="css/site.css?v=20261124-1" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0D10'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='13' font-weight='600' fill='%23FF6A1A'%3EYH%3C/text%3E%3C/svg%3E" />
-  <script src="js/main.js?v=20261121-2" defer></script>
-  <script src="js/motion.js?v=20261121-2" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" />
+  <link rel="stylesheet" href="css/home.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="blueprint" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="top">
-    <div class="container nav__inner">
-      <a class="brand" href="#top" aria-label="Yuri Hlebanja — back to top">
-        <span class="brand__mark" aria-hidden="true">YH</span>
-        <span>HLEBANJA</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav__links" role="list">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#engineering">Engineering</a></li>
-          <li><a href="#software">Software</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav__actions">
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-        </button>
-        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-menu-toggle>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <div class="sheet" id="sheet" hidden>
-    <nav aria-label="Mobile">
-      <ul>
-        <li><a href="#about"><span>N20</span>About</a></li>
-        <li><a href="#experience"><span>N30</span>Experience</a></li>
-        <li><a href="#engineering"><span>N40</span>Engineering</a></li>
-        <li><a href="#software"><span>N50</span>Software</a></li>
-        <li><a href="#skills"><span>N60</span>Skills</a></li>
-        <li><a href="#contact"><span>M30</span>Contact</a></li>
-      </ul>
-    </nav>
+<header class="hero">
+  <nav aria-label="Page sections"><a href="#about">About me</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+  <div class="intro">
+    <h1>Yuri Hlebanja</h1>
+    <p>I’m a hands-on problem solver in Toronto, with a background in engineering, operations and software.</p>
+    <p class="acts"><a class="btn main" href="mailto:yurihlebanja@gmail.com">Email me</a><a class="btn" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a></p>
   </div>
+  <svg class="city" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of the Toronto skyline across the lake at sunrise">
+    <defs>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A27C"/><stop offset=".35" stop-color="#3F6E8C"/><stop offset="1" stop-color="#17364F"/></linearGradient>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3DC"/><stop offset="1" stop-color="#FFD9A6"/></linearGradient>
+    </defs>
+    <circle cx="1130" cy="300" r="120" fill="url(#sun)"/>
+    <path fill="#E3A488" d="M0 392V318h60v-26h54v40h48v-62h62v48h40v-30h70v52h58v-84h44v60h64v-34h50v46h70v-70h52v58h60v-28h56v44h66v-60h60v36h70v-54h48v62h64v-40h56v54h60v-72h54v50h74v-30h50v44h70v-36h56v50h60v-24h50v98z"/>
+    <path fill="#A9736F" d="M120 400v-66h46v-44h40v32h36v-78h52v60h30v-36h48v50h34v-100h44v-14h10v14h6v92h38v-52h50v40h36v-84h42v70h40V276h46v54h34v-92h50v72h40v-48h44v66h34v-88h52v60h42v-32h46v48h40v-66h40v90h50v-44h44v70z"/>
+    <!-- CN Tower -->
+    <g>
+      <path fill="#17364F" d="M729 46h2l3 74h-8zM722 120h16l3 26h-22zM700 160q0-14 14-14h32q14 0 14 14l-6 14h-48zM719 174h22l6 130 12 100h-58l12-100z"/>
+      <path fill="#2F5874" d="M730 174h11l6 130 12 100h-29zM730 146h16q14 0 14 14l-6 14h-24z"/>
+    </g>
+    <!-- domed stadium -->
+    <path fill="#28506B" d="M560 404v-26q8-54 74-54t74 54v26z"/><path fill="none" stroke="#4A7894" stroke-width="3" d="M566 372q68-34 136 0M590 344q44-18 88 0"/>
+    <path fill="#28506B" d="M250 404V262h50v142zM320 404V206h58v198zM400 404V286h70v118zM486 404v-92h54v92zM790 404V230h56v174zM860 404V176h20v-16h22v16h20v228zM940 404V250h64v154zM1018 404V206h50v198zM1084 404V300h76v104zM1176 404V268h52v136zM1244 404v-80h84v80z"/>
+    <path fill="#17364F" d="M300 404V262h-14v142zM378 404V206h-18v198zM470 404V286h-20v118zM846 404V230h-16v174zM922 404V176h-16v228zM1004 404V250h-18v154zM1068 404V206h-14v198zM1160 404V300h-22v104zM1228 404V268h-16v136z"/>
+    <path fill="#FFD9A6" d="M332 226h8v8h-8zm14 24h8v8h-8zm-14 40h8v8h-8zm84 20h8v8h-8zm16 28h8v8h-8zM872 200h8v8h-8zm14 32h8v8h-8zm-14 46h8v8h-8zm82-10h8v8h-8zm16 40h8v8h-8zm62-74h8v8h-8zm0 48h8v8h-8zm66 60h8v8h-8zm22-20h8v8h-8zm74-30h8v8h-8zM804 252h8v8h-8zm12 44h8v8h-8zM500 336h8v8h-8zm20 24h8v8h-8zM264 290h8v8h-8zm0 50h8v8h-8z"/>
+    <path fill="#17364F" d="M0 404q40-22 90-12 40-22 84 0 40-14 76 12h1120q40-24 84-8 44-18 84 2 32-10 62 6v8H0z"/>
+    <path fill="url(#lake)" d="M0 408h1600v112H0z"/>
+    <path fill="#FFE3BD" opacity=".75" d="M1050 416h160l-14 5h-132zM1078 430h108l-10 5h-90zM1064 446h134l-16 5h-104zM1096 464h72l-8 5h-56zM1084 484h98l-10 5h-78z"/>
+    <path fill="#F7D3B0" opacity=".3" d="M120 432h150l-20 4H140zM420 452h190l-24 4H444zM700 436h90l-10 4h-70zM820 474h150l-16 4H836zM1300 440h180l-20 4h-140zM240 486h130l-14 4H254z"/>
+    <!-- sailboat -->
+    <path fill="#fff" d="M420 380v66h-40zM426 392v54h30z"/><path fill="#0E2436" d="M368 450h100l-14 16h-72z"/>
+  </svg>
+</header>
 
-  <main id="main" tabindex="-1">
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
-      <svg class="hero__toolpath" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <path class="toolpath rapid" d="M 120 118 L 700 118" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 6" opacity="0.6"/>
-        <path class="toolpath cut" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"
-          d="M 700 118 L 820 194 Q 820 130 884 130 L 1276 130 Q 1340 130 1340 194 L 1340 706 Q 1340 770 1276 770 L 884 770 Q 820 770 820 706 L 820 234 L 852 258 L 852 218 Q 852 162 908 162 L 1252 162 Q 1308 162 1308 218 L 1308 682 Q 1308 738 1252 738 L 908 738 Q 852 738 852 682 L 852 258 L 884 282 L 884 242 Q 884 194 932 194 L 1228 194 Q 1276 194 1276 242 L 1276 658 Q 1276 706 1228 706 L 932 706 Q 884 706 884 658 L 884 282 L 916 306 L 916 266 Q 916 226 956 226 L 1204 226 Q 1244 226 1244 266 L 1244 634 Q 1244 674 1204 674 L 956 674 Q 916 674 916 634 L 916 306 L 948 330 L 948 290 Q 948 258 980 258 L 1180 258 Q 1212 258 1212 290 L 1212 610 Q 1212 642 1180 642 L 980 642 Q 948 642 948 610 L 948 330 L 980 354 L 980 314 Q 980 290 1004 290 L 1156 290 Q 1180 290 1180 314 L 1180 586 Q 1180 610 1156 610 L 1004 610 Q 980 610 980 586 L 980 354 L 1012 378 L 1012 338 Q 1012 322 1028 322 L 1132 322 Q 1148 322 1148 338 L 1148 562 Q 1148 578 1132 578 L 1028 578 Q 1012 578 1012 562 L 1012 378 L 1044 404"/>
-        <g class="drills" stroke="currentColor" stroke-width="1" fill="none" opacity="0.8">
-          <g transform="translate(160 760)"><circle r="10"/><path d="M-18 0h36M0-18v36"/></g>
-          <g transform="translate(260 760)"><circle r="10"/><path d="M-18 0h36M0-18v36"/></g>
-          <g transform="translate(360 760)"><circle r="10"/><path d="M-18 0h36M0-18v36"/></g>
-        </g>
-        <g class="datum" font-family="monospace" font-size="12" fill="currentColor" opacity="0.7">
-          <path d="M 700 118 m -8 0 h 16 M 700 118 m 0 -8 v 16" stroke="currentColor"/>
-          <text x="712" y="108">G54 X0 Y0</text>
-        </g>
-      </svg>
-
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="hero__status" data-intro style="--i:0"><span class="dot" aria-hidden="true"></span>Toronto, ON · Open to new roles</p>
-          <h1 class="hero__title" id="hero-title">
-            <span class="line"><span data-intro style="--i:1">Yuri</span></span>
-            <span class="line"><span data-intro style="--i:2">Hlebanja</span></span>
-          </h1>
-          <p class="hero__role" data-intro style="--i:3"><span>5-Axis CNC Programmer</span><span>CAD/CAM &amp; Mechanical Design</span><span>AI-Driven Manufacturing</span></p>
-          <p class="hero__tagline" data-intro style="--i:4"><strong>From G-code to LLMs.</strong> I program and run 5-axis CNC machines to ±0.2&nbsp;mm — and build the AI software that makes manufacturing smarter.</p>
-          <div class="hero__ctas" data-intro style="--i:5">
-            <a class="btn btn--primary" href="#engineering">View work
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn" href="#contact">Get in touch</a>
-          </div>
-        </div>
-
-        <figure class="terminal" data-intro style="--i:2" aria-label="Decorative CNC program listing">
-          <div class="terminal__bar" aria-hidden="true">
-            <span class="lamp on"><i></i>SPINDLE</span>
-            <span class="lamp on"><i></i>COOLANT</span>
-            <span class="lamp hot"><i></i>FEED</span>
-            <span class="file">O1001.NC</span>
-          </div>
-          <pre class="terminal__body" aria-hidden="true" data-terminal><code><span class="ln"><span class="n">N10</span><span class="c">%</span></span><span class="ln"><span class="n">N20</span>O1001 <span class="c">(YH-PORTFOLIO)</span></span><span class="ln"><span class="n">N30</span><span class="g">G90 G54 G17 G21</span> <span class="c">(ABS, WCS, XY, MM)</span></span><span class="ln"><span class="n">N40</span>T01 <span class="m">M06</span> <span class="c">(6MM FLAT END MILL)</span></span><span class="ln"><span class="n">N50</span>S18000 <span class="m">M03</span></span><span class="ln opt"><span class="n">N60</span><span class="g">G43</span> H01 Z25. <span class="m">M08</span></span><span class="ln"><span class="n">N70</span><span class="g">G00</span> X0. Y0.</span><span class="ln opt"><span class="n">N80</span><span class="g">G01</span> Z-2. F600</span><span class="ln"><span class="n">N90</span><span class="g">G01</span> X120. Y40. F2400</span><span class="ln opt"><span class="n">N100</span><span class="c">(TOL ±0.2 — IN SPEC)</span></span><span class="ln"><span class="n">N110</span><span class="c">(LOADING: CAREER.NC)</span><span class="cursor"></span></span></code></pre>
-        </figure>
-      </div>
-
-      <div class="container" style="position:relative;z-index:1">
-        <ul class="stats" role="list" aria-label="Key figures" data-intro style="--i:6">
-          <li class="stat"><span class="stat__value num"><span data-count="0.2" data-prefix="±">±0.2</span><span class="unit">mm</span></span><span class="stat__label">5-axis tolerance</span></li>
-          <li class="stat"><span class="stat__value num"><span data-count="8">8</span>+<span class="unit">yrs</span></span><span class="stat__label">Fabrication &amp; mfg</span></li>
-          <li class="stat"><span class="stat__value num"><span data-count="29">29</span></span><span class="stat__label">ECHO milestones shipped</span></li>
-          <li class="stat"><span class="stat__value">Honours</span><span class="stat__label">CNC &amp; Mastercam diploma</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ N20 ABOUT ============ -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N20 Origin</span>
-          <h2 id="about-title">Shop floor and source code.</h2>
-        </header>
-        <div class="about__grid">
-          <div class="about__copy" data-reveal>
-            <p class="lead">I'm a CAD/CAM programmer and CNC operator with 8+ years of hands-on fabrication across granite, marble, quartz, quartzite, porcelain and aluminium/steel sheet metal.</p>
-            <p>I build programs from engineering drawings in Mastercam, AutoCAD and EasyStone CAM, verify them in simulation before a single chip is cut, and inspect parts to ASME&nbsp;Y14.5 GD&amp;T. My foundation is mechanical engineering technology and applied physics.</p>
-            <p>My edge is software. I write Python, TypeScript and Rust to build local-first AI tools, LLM systems and automation that connect the machine on the floor with the decisions made on screen.</p>
-          </div>
-          <div class="bridge" data-reveal aria-label="Two disciplines">
-            <div class="bridge__col">
-              <span class="bridge__head mono">// MACHINE</span>
-              <ul role="list">
-                <li>5-axis Brembana (CMS) router</li>
-                <li>Mastercam Mill &amp; Lathe</li>
-                <li>SolidWorks · Inventor · AutoCAD</li>
-                <li>GD&amp;T · FAI · calibration</li>
-                <li>Stone, composite, sheet metal</li>
-              </ul>
-            </div>
-            <div class="bridge__link" aria-hidden="true">
-              <svg viewBox="0 0 40 120" preserveAspectRatio="none"><path d="M20 0 V120" stroke="currentColor" stroke-dasharray="3 5"/><circle cx="20" cy="60" r="5" fill="currentColor"/></svg>
-            </div>
-            <div class="bridge__col">
-              <span class="bridge__head mono">// SOFTWARE</span>
-              <ul role="list">
-                <li>Python · TypeScript · Rust</li>
-                <li>React · Next.js · FastAPI · Tauri</li>
-                <li>Claude · OpenAI · Groq · Ollama</li>
-                <li>MCP · RAG · local speech AI</li>
-                <li>ML on machining process data</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ N30 EXPERIENCE ============ -->
-    <section class="section" id="experience" aria-labelledby="exp-title">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N30 Operations</span>
-          <h2 id="exp-title">Career, run in sequence.</h2>
-          <p>Seven roles across CNC programming, CAD design, operations and business development.</p>
-        </header>
-
-        <ol class="timeline" role="list" data-timeline>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 01</span><span class="op__date mono">Jun 2026 – Dec 2026</span></div>
-              <h3>Business Development Administrator</h3>
-              <p class="op__co">XAVANTE · Toronto, ON</p>
-              <ul class="op__list">
-                <li>Business development for an importer of outdoor building products: market and competitor research, price lists, Excel sales projections, negotiation and closing.</li>
-                <li>Managed 40&nbsp;ft container purchasing and warehouse operations as a licensed forklift and overhead crane operator; designed and built the showroom.</li>
-                <li>Built the company website and social presence; wrote installation manuals and ran contractor training.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Market research</li><li class="chip">Excel</li><li class="chip">Sales</li><li class="chip">Logistics</li></ul>
-            </article>
-          </li>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 02</span><span class="op__date mono">Jun 2026 – Aug 2026</span></div>
-              <h3>CNC Programmer</h3>
-              <p class="op__co">Flynn Group of Companies · Mississauga, ON</p>
-              <ul class="op__list">
-                <li>Programmed and ran CNC equipment for architectural sheet metal (aluminium &amp; steel) to ±0.1&nbsp;mm using AutoCAD and Mastercam.</li>
-                <li>Operated shear, press brake, laser and CNC router, from programming and setup through cutting, forming and inspection against drawings.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Mastercam</li><li class="chip">AutoCAD</li><li class="chip">Sheet metal</li><li class="chip">±0.1 mm</li></ul>
-            </article>
-          </li>
-          <li class="op op--key" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 03</span><span class="op__date mono">Apr 2026 – Jun 2026</span></div>
-              <h3>5-Axis CNC Programmer / Operator</h3>
-              <p class="op__co">AST Stone · York, ON</p>
-              <ul class="op__list">
-                <li>Programmed, set up and ran a Brembana (CMS) 5-axis CNC router to ±0.2&nbsp;mm on natural and engineered stone with AutoCAD, Mastercam and EasyStone CAM.</li>
-                <li>Performed machine calibration and preventive maintenance to hold tolerance and maximise spindle uptime.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">5-axis</li><li class="chip">Brembana CMS</li><li class="chip">EasyStone</li><li class="chip">±0.2 mm</li></ul>
-            </article>
-          </li>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 04</span><span class="op__date mono">2023 – 2025</span></div>
-              <h3>Warehouse Manager</h3>
-              <p class="op__co">Better Marble · Toronto, ON</p>
-              <ul class="op__list">
-                <li>Ran daily operations of a 22,000&nbsp;sq&nbsp;ft stone and composite manufacturing and warehouse facility: material handling, containers, inventory and shipping.</li>
-                <li>Trained and supervised staff on overhead crane, forklift and warehouse safety under Ontario MOL regulations; led product presentations.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Operations</li><li class="chip">Safety training</li><li class="chip">Inventory</li></ul>
-            </article>
-          </li>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 05</span><span class="op__date mono">2023</span></div>
-              <h3>CAD Designer / CNC Operator &amp; Installer</h3>
-              <p class="op__co">Counter Culture · Toronto, ON</p>
-              <ul class="op__list">
-                <li>Turned client specifications into 3D models and 2D fabrication drawings (SketchUp Pro, AutoCAD) with GD&amp;T annotation and BOMs.</li>
-                <li>Scoped projects with clients and designers, calculated material and CNC runtime for quotes, and ran CNC on stone and composite sheet.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">SketchUp Pro</li><li class="chip">AutoCAD</li><li class="chip">BOM</li><li class="chip">Quoting</li></ul>
-            </article>
-          </li>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 06</span><span class="op__date mono">2021 – 2023</span></div>
-              <h3>Construction Project Manager</h3>
-              <p class="op__co">Apoena Development · Toronto, ON</p>
-              <ul class="op__list">
-                <li>Estimated time, material and labour for residential and commercial builds; produced feasibility studies and client document packages.</li>
-                <li>Scheduled trades and managed subcontractors from kickoff through deficiency resolution.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Estimating</li><li class="chip">Scheduling</li><li class="chip">Feasibility</li></ul>
-            </article>
-          </li>
-          <li class="op" data-reveal>
-                        <article class="op__card">
-              <div class="op__meta"><span class="op__n mono">OP 07</span><span class="op__date mono">2019 – 2021</span></div>
-              <h3>CNC Programmer / Machine Operator</h3>
-              <p class="op__co">Diamante · Toronto, ON</p>
-              <ul class="op__list">
-                <li>Set up jobs from engineering drawings, selected tooling and optimised toolpaths to cut cycle time and material waste.</li>
-                <li>Interpreted drawings to ASME Y14.5 GD&amp;T, including MMC/LMC and bonus tolerance; kept calibration logs and PM schedules.</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Toolpath optimisation</li><li class="chip">GD&amp;T</li><li class="chip">Calibration</li></ul>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ N40 ENGINEERING ============ -->
-    <section class="section" id="engineering" aria-labelledby="eng-title">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N40 Parts</span>
-          <h2 id="eng-title">Engineering projects.</h2>
-          <p>CAM programming, parametric design and simulation, each one verified before it would ever touch a machine.</p>
-        </header>
-
-        <div class="parts">
-          <article class="part" data-reveal>
-            <figure class="part__media part__media--dark">
-              <picture>
-                <source type="image/webp" srcset="img/autocad-inline4-engine-800.webp 800w, img/autocad-inline4-engine-1404.webp 1404w" sizes="(min-width: 1024px) 380px, 100vw" />
-                <img src="img/autocad-inline4-engine-800.jpg" width="800" height="716" loading="lazy" decoding="async" alt="AutoCAD 3D model of an inline-four piston and crankshaft assembly." />
-              </picture>
-            </figure>
-            <div class="part__body">
-              <span class="part__tool mono">AutoCAD 3D</span>
-              <h3>Inline-4 Piston–Crankshaft Assembly</h3>
-              <p>Dimension-driven solids for pistons, connecting rods and crankshaft, assembled to show reciprocating-to-rotary motion, plus a formal project proposal.</p>
-              <div class="fcf" aria-label="Four cylinders, parametric"><span class="sym" aria-hidden="true">◎</span><span class="val">I-4</span><span>Parametric solids</span></div>
-            </div>
-          </article>
-
-          <article class="part" data-reveal>
-            <figure class="part__media">
-              <picture>
-                <source type="image/webp" srcset="img/solidworks-exhaust-manifold-530.webp" />
-                <img src="img/solidworks-exhaust-manifold-530.jpg" width="530" height="341" loading="lazy" decoding="async" alt="SolidWorks model of a four-into-one exhaust manifold with equal-length runners." />
-              </picture>
-            </figure>
-            <div class="part__body">
-              <span class="part__tool mono">SolidWorks</span>
-              <h3>4-into-1 Exhaust Manifold + FEA</h3>
-              <p>Equal-length swept runners, flanges and brackets as independent parametric features; static FEA used to iterate wall thickness and fillets for factor of safety.</p>
-              <div class="fcf" aria-label="Four equal-length runners"><span class="sym" aria-hidden="true">⏥</span><span class="val">4 → 1</span><span>Equal-length runners</span></div>
-            </div>
-          </article>
-
-          <article class="part" data-reveal>
-            <figure class="part__media">
-              <picture>
-                <source type="image/webp" srcset="img/mastercam-mill-arbor-press-600.webp" />
-                <img src="img/mastercam-mill-arbor-press-600.jpg" width="600" height="351" loading="lazy" decoding="async" alt="Mastercam Mill virtual setup: an arbor press C-frame clamped in a vise on a T-slot milling table." />
-              </picture>
-            </figure>
-            <div class="part__body">
-              <span class="part__tool mono">Mastercam Mill</span>
-              <h3>Arbor Press C-Frame: Fixturing &amp; Verify</h3>
-              <p>Full virtual setup in a vise on a T-slot table: WCS and planes per face, then facing, pocketing, contour and drilling, collision-checked before posting.</p>
-              <div class="fcf" aria-label="Multi-plane work coordinate setup"><span class="sym" aria-hidden="true">⌖</span><span class="val">G54</span><span>Multi-plane WCS</span></div>
-            </div>
-          </article>
-
-          <article class="part" data-reveal>
-            <figure class="part__media part__media--lathe">
-              <picture>
-                <source type="image/webp" srcset="img/mastercam-lathe-shaft-500.webp" />
-                <img src="img/mastercam-lathe-shaft-500.jpg" width="500" height="452" loading="lazy" decoding="async" alt="Mastercam Lathe simulation of a threaded shaft at the final OD thread operation." />
-              </picture>
-            </figure>
-            <div class="part__body">
-              <span class="part__tool mono">Mastercam Lathe</span>
-              <h3>18-Operation Shaft with Stock Flip</h3>
-              <p>Turning, facing, grooving and OD threading machined from both ends, with Verify used to track the stock model and catch collisions.</p>
-              <div class="fcf" aria-label="18 operations, 1 hour 31 minutes in-cut"><span class="sym" aria-hidden="true">⌀</span><span class="val">18 ops</span><span>1 h 31 min in-cut</span></div>
-            </div>
-          </article>
-
-          <article class="part part--wide" data-reveal>
-            <figure class="part__media">
-              <picture>
-                <source type="image/webp" srcset="img/inventor-scissor-jack-800.webp 800w, img/inventor-scissor-jack-1600.webp 1600w" sizes="(min-width: 1024px) 760px, 100vw" />
-                <img src="img/inventor-scissor-jack-800.jpg" width="800" height="519" loading="lazy" decoding="async" alt="Autodesk Inventor stress analysis of a scissor jack under a vertical load, showing a safety-factor plot with a minimum of 13.36." />
-              </picture>
-            </figure>
-            <div class="part__body">
-              <span class="part__tool mono">Autodesk Inventor</span>
-              <h3>Scissor Jack: Assembly, Motion &amp; Stress</h3>
-              <p>Modelled X-linkage scissor arms, base and saddle plates, lead screw and pivot pins into a constrained assembly, validated full travel with motion simulation, and produced a multi-view assembly drawing with a dimensioned BOM.</p>
-              <div class="fcf" aria-label="Minimum safety factor 13.36"><span class="sym" aria-hidden="true">SF</span><span class="val">13.36 min</span><span>16,005 nodes</span></div>
-              <ul class="chips" role="list"><li class="chip">Assembly constraints</li><li class="chip">Motion study</li><li class="chip">Stress analysis</li><li class="chip">BOM</li></ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ N50 SOFTWARE ============ -->
-    <section class="section" id="software" aria-labelledby="sw-title">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N50 Systems</span>
-          <h2 id="sw-title">Software I've built.</h2>
-          <p>AI assistants, DevOps learning tools and product-grade web apps, built with real engineering process: ADRs, milestone gates, automated tests and threat models.</p>
-        </header>
-
-        <article class="system system--flagship" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Flagship · v2.0 alpha · Linux</span>
-            <h3>JARVIS 2.0</h3>
-            <p class="system__pitch">AI command center for the desktop: every task, contact, plan and AI provider on one screen, with an emergency stop.</p>
-            <ul class="system__points">
-              <li><strong>Command center:</strong> live CPU, memory, disk and network health, schedule, alerts and AI provider status on one screen</li>
-              <li><strong>Emergency controls:</strong> Emergency Stop halts turns, speech, automations and connections; Take Control limits the assistant to reading</li>
-              <li><strong>Multi-provider AI:</strong> Claude, Groq, Gemini, Mistral, NVIDIA or local Ollama, with fallback and a monthly budget</li>
-              <li><strong>Safe tool use:</strong> approval cards show the exact change, every action is logged and changes can be undone</li>
-              <li><strong>Life Planner built in:</strong> goals, habits, routines and a weekly timeline next to tasks, contacts and deals</li>
-              <li><strong>Engineering:</strong> 88 architecture decision records, a threat model and 4,200+ automated tests, built on the ECHO core</li>
-            </ul>
-            <dl class="system__stats">
-              <div><dt>Tests</dt><dd class="mono">4,200+</dd></div>
-              <div><dt>ADRs</dt><dd class="mono">88</dd></div>
-              <div><dt>Stage</dt><dd class="mono">Alpha</dd></div>
-            </dl>
-            <ul class="chips" role="list"><li class="chip">Rust · Tauri 2</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Python 3.12</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">MCP</li><li class="chip">Playwright</li></ul>
-            <p><a class="btn btn--primary" href="https://github.com/YurihTal/jarvis-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of JARVIS 2.0 (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-          <figure class="shot">
-            <picture>
-              <source type="image/webp" srcset="img/jarvis-2.0-command-center-800.webp 800w, img/jarvis-2.0-command-center-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
-              <img src="img/jarvis-2.0-command-center-800.jpg" width="800" height="450" loading="lazy" decoding="async" alt="JARVIS command center: system health, schedule and alerts on the left, a glowing AI core in the middle, tasks, AI provider status and an emergency stop on the right." />
-            </picture>
-            <figcaption class="mono">JARVIS 2.0 · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-
-        <article class="system system--flagship system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Desktop app · 6 certification exams</span>
-            <h3>DevOps Cert Prep</h3>
-            <p class="system__pitch">Study app for AWS, Kubernetes and Terraform exams, with auto-graded labs on real clusters.</p>
-            <ul class="system__points">
-              <li><strong>Six certification exams:</strong> AWS Solutions Architect, CloudOps and DevOps Professional, CKAD, CKA and Terraform, scored against the official exam guides</li>
-              <li><strong>Auto-graded labs:</strong> 86 scenarios on real tools: kind clusters, Multipass VMs and LocalStack</li>
-              <li><strong>Spaced repetition:</strong> FSRS scheduling over 2,700+ flashcards, questions, scenarios and command drills</li>
-              <li><strong>Mock exams:</strong> timed and scored by domain, including performance-based Kubernetes exams</li>
-              <li><strong>CI/CD:</strong> GitHub Actions runs linting, type checks, tests and content validation</li>
-            </ul>
-            <dl class="system__stats">
-              <div><dt>Labs</dt><dd class="mono">86</dd></div>
-              <div><dt>Items</dt><dd class="mono">2,700+</dd></div>
-              <div><dt>Exams</dt><dd class="mono">6</dd></div>
-            </dl>
-            <ul class="chips" role="list"><li class="chip">Electron</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">SQLite</li><li class="chip">Docker</li><li class="chip">kind</li><li class="chip">Terraform</li><li class="chip">LocalStack</li><li class="chip">GitHub Actions</li></ul>
-            <p><a class="btn btn--primary" href="https://github.com/YurihTal/devops-cert-prep-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of DevOps Cert Prep (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-          <figure class="shot">
-            <picture>
-              <source type="image/webp" srcset="img/devops-cert-prep-dashboard-800.webp 800w, img/devops-cert-prep-dashboard-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
-              <img src="img/devops-cert-prep-dashboard-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="DevOps Cert Prep dashboard: course progress for each certification and readiness by exam domain." />
-            </picture>
-            <figcaption class="mono">DEVOPS CERT PREP · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-
-        <article class="system system--flagship system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Local web app · v0.9 preview</span>
-            <h3>Runlevel</h3>
-            <p class="system__pitch">Private learning platform for IT, DevOps and software, with terminal labs, outage drills and an AI tutor that runs at home.</p>
-            <ul class="system__points">
-              <li><strong>Incident Lab:</strong> 14 simulated incidents (bad deploys, expired certificates, full disks) with metrics, logs and blameless postmortems</li>
-              <li><strong>Terminal labs:</strong> 600+ labs started, checked and submitted from the command line</li>
-              <li><strong>Career paths:</strong> ordered course paths for jobs such as DevOps Engineer, with time estimates</li>
-              <li><strong>In-browser exercises:</strong> Python, JavaScript and SQL run locally through WebAssembly</li>
-              <li><strong>Private AI tutor:</strong> hints before answers, on a self-hosted Ollama model</li>
-              <li><strong>CI:</strong> GitHub Actions checks content, exercise solutions and tests</li>
-            </ul>
-            <dl class="system__stats">
-              <div><dt>Labs</dt><dd class="mono">600+</dd></div>
-              <div><dt>Courses</dt><dd class="mono">200</dd></div>
-              <div><dt>Incidents</dt><dd class="mono">14</dd></div>
-            </dl>
-            <ul class="chips" role="list"><li class="chip">Node.js</li><li class="chip">JavaScript</li><li class="chip">SQLite</li><li class="chip">Pyodide</li><li class="chip">Ollama</li><li class="chip">Mermaid</li><li class="chip">GitHub Actions</li></ul>
-            <p><a class="btn btn--primary" href="https://github.com/YurihTal/runlevel-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of Runlevel (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-          <figure class="shot">
-            <picture>
-              <source type="image/webp" srcset="img/runlevel-incident-lab-800.webp 800w, img/runlevel-incident-lab-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
-              <img src="img/runlevel-incident-lab-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="Runlevel Incident Lab: a SEV2 alert after a deploy, error rate and latency charts, and buttons to investigate, mitigate and communicate." />
-            </picture>
-            <figcaption class="mono">RUNLEVEL · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-
-        <article class="system system--flagship system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Web app + phone · Canada</span>
-            <h3>Money Planner</h3>
-            <p class="system__pitch">Household budgeting and planning for couples, where each person keeps control of what they share.</p>
-            <ul class="system__points">
-              <li><strong>Privacy between partners:</strong> sharing rules enforced in PostgreSQL with row-level security, not only in the interface</li>
-              <li><strong>Accurate money:</strong> integer cents throughout; transfers and card payments never count as spending</li>
-              <li><strong>Planning:</strong> 90-day cash forecast, goals, debt payoff and Canadian registered accounts</li>
-              <li><strong>Bank imports:</strong> CSV, OFX and QFX files with duplicate detection</li>
-              <li><strong>Offline-ready:</strong> installable on a phone; entries made offline sync once</li>
-              <li><strong>Engineering:</strong> 1,000+ automated tests, sign-in with two-factor codes, and scripted backup and restore tests</li>
-            </ul>
-            <dl class="system__stats">
-              <div><dt>Tests</dt><dd class="mono">1,000+</dd></div>
-              <div><dt>ADRs</dt><dd class="mono">18</dd></div>
-              <div><dt>Stage</dt><dd class="mono">Trial</dd></div>
-            </dl>
-            <ul class="chips" role="list"><li class="chip">React 19</li><li class="chip">TypeScript</li><li class="chip">Fastify</li><li class="chip">PostgreSQL 16</li><li class="chip">Row-level security</li><li class="chip">PWA</li><li class="chip">Docker</li><li class="chip">Playwright</li></ul>
-            <p><a class="btn btn--primary" href="https://github.com/YurihTal/money-planner-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> of Money Planner (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-          <figure class="shot">
-            <picture>
-              <source type="image/webp" srcset="img/money-planner-home-800.webp 800w, img/money-planner-home-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
-              <img src="img/money-planner-home-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="Money Planner home: safe to spend, spending this month against last month, upcoming bills and accounts." />
-            </picture>
-            <figcaption class="mono">MONEY PLANNER · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-
-        <article class="system system--flagship system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Desktop app · v2.9.0</span>
-            <h3>ECHO</h3>
-            <p class="system__pitch">Local-first AI desktop assistant with agentic tool use, on-device voice and retrieval-augmented search.</p>
-            <ul class="system__points">
-              <li><strong>LLM orchestration:</strong> model router (Claude → Groq → local Ollama) with automatic fallback and budget control</li>
-              <li><strong>Agentic tool use:</strong> MCP integrations (Gmail, Calendar, Drive, Notion) with tiered permissions, approval gates and one-click undo</li>
-              <li><strong>On-device voice:</strong> wake word, speech-to-text (faster-whisper) and text-to-speech (Kokoro)</li>
-              <li><strong>RAG search:</strong> semantic retrieval over notes and documents with cited sources</li>
-              <li><strong>Prompt-injection defence:</strong> taint tracking keeps untrusted content from triggering actions</li>
-              <li><strong>Privacy-first architecture:</strong> Tauri + React client, Python/FastAPI core and SQLite, all running locally</li>
-            </ul>
-            <dl class="system__stats">
-              <div><dt>Milestones</dt><dd class="mono">29</dd></div>
-              <div><dt>ADRs</dt><dd class="mono">36+</dd></div>
-              <div><dt>Packages</dt><dd class="mono">.deb · AppImage</dd></div>
-            </dl>
-            <ul class="chips" role="list"><li class="chip">Rust · Tauri 2</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Python 3.12</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">MCP</li><li class="chip">faster-whisper</li></ul>
-            <p><a class="btn btn--primary" href="echo/">Read the ECHO case study
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-              <a class="btn" href="https://github.com/YurihTal/echo-showcase" target="_blank" rel="noopener">Showcase on GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
-          </div>
-          <figure class="shot">
-            <a href="echo/#screens" aria-label="See all ECHO screens">
-              <picture>
-                <source type="image/webp" srcset="img/echo/echo-dashboard-640.webp 640w, img/echo/echo-dashboard.webp 1083w" sizes="(min-width: 1024px) 520px, 100vw" />
-                <img src="img/echo/echo-dashboard-640.jpg" srcset="img/echo/echo-dashboard-640.jpg 640w, img/echo/echo-dashboard.jpg 1083w" sizes="(min-width: 1024px) 520px, 100vw" width="1083" height="834" loading="lazy" decoding="async" alt="ECHO's dashboard: overdue, due today, due this week and done counts, progress per week, projects, habits and the deal pipeline." />
-              </picture>
-            </a>
-            <figcaption class="mono">ECHO / DASHBOARD · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-
-        <div class="systems-pair">
-          <article class="system" data-reveal>
-            <div class="system__copy">
-              <span class="part__tool mono">Self-hosted · Ryzen 7 7700 + RTX 4060</span>
-              <h3>AXIOM</h3>
-              <p class="system__pitch">Self-hosted multi-agent AI platform that plans, builds and reviews software across projects.</p>
-              <ul class="system__points">
-                <li><strong>Multi-agent orchestration:</strong> seven role-based agents turn goals into tasks through a PostgreSQL job queue (pg-boss)</li>
-                <li><strong>Cross-model code review:</strong> MIRROR Council: Claude, local Ollama and GPT-4o-mini verdicts drive automated revision loops and nightly audits</li>
-                <li><strong>Model routing:</strong> local Ollama, Claude and OpenAI behind one interface</li>
-                <li><strong>Mission Control:</strong> real-time goal pipeline, agent-thread viewer and approve-before-merge workflow</li>
-                <li><strong>Security &amp; remote ops:</strong> credential auth, route-level authorization, environment-only secrets; Telegram control via an OpenClaw gateway</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">Next.js 16</li><li class="chip">Prisma</li><li class="chip">PostgreSQL</li><li class="chip">pg-boss</li><li class="chip">NextAuth</li><li class="chip">Ollama</li><li class="chip">Claude</li><li class="chip">OpenAI</li></ul>
-            </div>
-          </article>
-
-          <article class="system" data-reveal>
-            <div class="system__copy">
-              <span class="part__tool mono">Web app · 116 species · 20 plants</span>
-              <h3>AquaVerse</h3>
-              <p class="system__pitch">Aquarium planning and care web app built on a rules-based compatibility engine.</p>
-              <ul class="system__points">
-                <li><strong>Compatibility engine:</strong> rules-based fish and plant matching with explained conflicts and filtration-aware bioload</li>
-                <li><strong>Cycle Assistant:</strong> nitrogen-cycle tracking with pH- and temperature-adjusted ammonia (NH₃) toxicity grading</li>
-                <li><strong>Water analytics:</strong> parameter trends, alerts, maintenance schedules and per-tank budgeting</li>
-                <li><strong>Smart supplies:</strong> equipment sized to the tank, per-species food lists and shareable tank cards</li>
-                <li><strong>Architecture:</strong> Vite + React, pure calculation engine, Zustand store, design-token theming (light / dark)</li>
-              </ul>
-              <ul class="chips" role="list"><li class="chip">React</li><li class="chip">Vite</li><li class="chip">Zustand</li><li class="chip">CSS Modules</li><li class="chip">Three.js</li><li class="chip">Design tokens</li></ul>
-              <p><a class="btn btn--primary" href="https://yurihtal.github.io/aquaverse-site/" target="_blank" rel="noopener">Try AquaVerse<span class="sr-only"> (opens in a new tab)</span>
-                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </a></p>
-            </div>
-          </article>
-        </div>
-
-        <article class="system system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Website · pre-launch · EN / FR</span>
-            <h3>InBrasil Canada</h3>
-            <p class="system__pitch">Bilingual (EN / FR) product website for my recycled-plastic building-products company.</p>
-            <ul class="system__points">
-              <li><strong>Static generation:</strong> 94 pages built from a Shopify theme, ready for Shopify checkout without a rewrite</li>
-              <li><strong>Product tooling:</strong> 3D previews, SketchUp-ready models, spec sheets, deck estimator and product compare</li>
-              <li><strong>Quality gates:</strong> automated theme, estimator and page tests plus WCAG 2.1 AA checks (axe-core)</li>
-              <li><strong>CI/CD:</strong> GitHub Actions builds from a private repo and publishes only the finished pages</li>
-            </ul>
-            <ul class="chips" role="list"><li class="chip">Shopify Liquid</li><li class="chip">Static site build</li><li class="chip">JavaScript</li><li class="chip">i18n</li><li class="chip">axe-core</li><li class="chip">GitHub Actions</li></ul>
-            <p><a class="btn btn--primary" href="https://yurihtal.github.io/inBrasil-site/" target="_blank" rel="noopener">Visit the site<span class="sr-only"> (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-        </article>
-
-        <article class="system system--flagship system--site" data-reveal>
-          <div class="system__copy">
-            <span class="part__tool mono">Desktop app · v0.1.1 · Linux</span>
-            <h3>Life Planner</h3>
-            <p class="system__pitch">Local-first, keyboard-driven desktop planner that links long-term goals to daily execution.</p>
-            <ul class="system__points">
-              <li><strong>Goal-to-time-block planning:</strong> 12-week cycles, up to 3 active goals, 15-minute timeline with a 20% capacity buffer</li>
-              <li><strong>Adaptive estimation:</strong> planned-vs-actual tracking computes a personal duration multiplier</li>
-              <li><strong>Guided rituals:</strong> morning plan, evening shutdown and weekly review</li>
-              <li><strong>Behavioural habit engine:</strong> if-then plans, consistency scoring, "never miss twice" nudges and repair tokens</li>
-              <li><strong>Sync-ready data layer:</strong> SQLite with time-ordered IDs, per-field change log and hybrid logical clocks; atomic writes and daily backups</li>
-            </ul>
-            <ul class="chips" role="list"><li class="chip">Electron</li><li class="chip">React</li><li class="chip">SQLite</li><li class="chip">esbuild</li><li class="chip">Node test runner</li><li class="chip">.deb · AppImage</li></ul>
-            <p><a class="btn btn--primary" href="https://github.com/YurihTal/life-planner-showcase" target="_blank" rel="noopener">See screenshots &amp; design<span class="sr-only"> (opens in a new tab)</span>
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a></p>
-          </div>
-          <figure class="shot">
-            <picture>
-              <source type="image/webp" srcset="img/life-planner-today-800.webp 800w, img/life-planner-today-1440.webp 1440w" sizes="(min-width: 1024px) 520px, 100vw" />
-              <img src="img/life-planner-today-800.jpg" width="800" height="500" loading="lazy" decoding="async" alt="Life Planner's Today view: three most important tasks, habit check-ins, a running time block and the day timeline." />
-            </picture>
-            <figcaption class="mono">LIFE PLANNER / TODAY VIEW · SAMPLE DATA</figcaption>
-          </figure>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ N60 SKILLS ============ -->
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N60 Tool library</span>
-          <h2 id="skills-title">Skills.</h2>
-        </header>
-        <div class="tools">
-          <section class="tool" data-reveal aria-labelledby="t1"><h3 id="t1"><span class="mono">T01</span>CNC Programming</h3>
-            <ul class="chips" role="list"><li class="chip">Mastercam Mill</li><li class="chip">Mastercam Lathe</li><li class="chip">EasyStone CAM</li><li class="chip">G-code / M-code</li><li class="chip">3/4/5-axis toolpaths</li><li class="chip">WCS &amp; work offsets</li><li class="chip">Stock flip / multi-setup</li><li class="chip">Verify &amp; simulation</li><li class="chip">Post-processor config</li><li class="chip">Cycle-time reduction</li></ul></section>
-          <section class="tool" data-reveal aria-labelledby="t2"><h3 id="t2"><span class="mono">T02</span>Machine Operation</h3>
-            <ul class="chips" role="list"><li class="chip">Brembana (CMS) 5-axis</li><li class="chip">CNC routers</li><li class="chip">Shear</li><li class="chip">Press brake</li><li class="chip">Laser</li><li class="chip">Fixturing</li><li class="chip">Tool selection</li><li class="chip">Calibration</li><li class="chip">Preventive maintenance</li></ul></section>
-          <section class="tool" data-reveal aria-labelledby="t3"><h3 id="t3"><span class="mono">T03</span>CAD &amp; Drawing</h3>
-            <ul class="chips" role="list"><li class="chip">SolidWorks + Simulation</li><li class="chip">Autodesk Inventor</li><li class="chip">AutoCAD 2D/3D</li><li class="chip">SketchUp Pro</li><li class="chip">Manufacturing drawings</li><li class="chip">Assembly drawings</li><li class="chip">BOMs</li><li class="chip">DFM</li></ul></section>
-          <section class="tool" data-reveal aria-labelledby="t4"><h3 id="t4"><span class="mono">T04</span>Quality &amp; GD&amp;T</h3>
-            <ul class="chips" role="list"><li class="chip">ASME Y14.5</li><li class="chip">MMC / LMC</li><li class="chip">Bonus tolerance</li><li class="chip">First article inspection</li><li class="chip">In-process inspection</li><li class="chip">Calibration logs</li><li class="chip">NCRs</li></ul></section>
-          <section class="tool tool--wide" data-reveal aria-labelledby="t5"><h3 id="t5"><span class="mono">T05</span>Software &amp; AI</h3>
-            <ul class="chips" role="list"><li class="chip">Python</li><li class="chip">TypeScript</li><li class="chip">JavaScript</li><li class="chip">Rust (Tauri 2)</li><li class="chip">React</li><li class="chip">Next.js</li><li class="chip">Node.js</li><li class="chip">FastAPI</li><li class="chip">SQLite</li><li class="chip">Prisma</li><li class="chip">Tailwind</li><li class="chip">Vite</li><li class="chip">Git</li><li class="chip">GitHub Actions</li><li class="chip">Docker</li><li class="chip">PostgreSQL</li><li class="chip">Linux</li><li class="chip">REST / WebSocket</li><li class="chip">LLM integration</li><li class="chip">MCP</li><li class="chip">RAG</li><li class="chip">Local speech AI</li><li class="chip">Multi-agent orchestration</li><li class="chip">AI security</li><li class="chip">ML on machining data</li></ul></section>
-          <section class="tool" data-reveal aria-labelledby="t6"><h3 id="t6"><span class="mono">T06</span>Additive &amp; Prototyping</h3>
-            <ul class="chips" role="list"><li class="chip">FDM</li><li class="chip">Resin (MSLA)</li><li class="chip">STL repair</li><li class="chip">Slicer config</li><li class="chip">Jigs &amp; fixtures</li><li class="chip">Fit-check parts</li></ul></section>
-          <section class="tool" data-reveal aria-labelledby="t7"><h3 id="t7"><span class="mono">T07</span>Business &amp; Operations</h3>
-            <ul class="chips" role="list"><li class="chip">Market research</li><li class="chip">Excel projections</li><li class="chip">Quoting</li><li class="chip">Negotiation</li><li class="chip">Container purchasing</li><li class="chip">Warehouse management</li><li class="chip">Contractor training</li></ul></section>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ N70 EDUCATION ============ -->
-    <section class="section" id="education" aria-labelledby="edu-title">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="code-label">N70 Calibration</span>
-          <h2 id="edu-title">Education &amp; credentials.</h2>
-        </header>
-
-        <div class="edu">
-          <article class="credential" data-reveal>
-            <div class="credential__seal" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/><circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M24 33l6 6 11-13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <span class="part__tool mono">Diploma with Honours · Conferred 13 Jul 2026</span>
-            <h3>CNC and Mastercam Technology</h3>
-            <p class="op__co">Metro College of Technology · Toronto, ON · 2026</p>
-            <ul class="op__list">
-              <li>Mastercam (Mill &amp; Lathe), SolidWorks, Inventor, AutoCAD, GD&amp;T, CAD/CAM programming, multi-axis machining, PLCs and mechatronics.</li>
-              <li>AI-Driven Manufacturing Processes: machine learning on CNC process data, predictive maintenance and process optimisation, plus Python for manufacturing automation.</li>
-            </ul>
-            <figure class="credential__doc">
-              <a href="img/metro-diploma-cnc-mastercam-1400.jpg" target="_blank" rel="noopener" aria-label="Open the diploma full size (opens in a new tab)">
-                <picture>
-                  <source type="image/webp" srcset="img/metro-diploma-cnc-mastercam-700.webp 700w, img/metro-diploma-cnc-mastercam-1400.webp 1400w" sizes="(min-width: 1024px) 460px, 90vw" />
-                  <img src="img/metro-diploma-cnc-mastercam-700.jpg" width="700" height="500" loading="lazy" decoding="async" alt="Diploma from Metro College of Technology conferring CNC and Mastercam Technology with Honours on Yuri Hlebanja, Toronto, July 13, 2026. Middle name and signatures blurred for privacy." />
-                </picture>
-              </a>
-              <figcaption class="mono">Diploma · open full size</figcaption>
-            </figure>
-          </article>
-
-          <div class="edu__list" data-reveal>
-            <h3 class="edu__h mono">Prior study</h3>
-            <dl class="rows">
-              <div><dt>Mechanical Engineering Technology &amp; Design</dt><dd>George Brown College · 2018</dd></div>
-              <div><dt>Medical Physics</dt><dd>Ryerson University (now TMU) · 2015</dd></div>
-            </dl>
-            <h3 class="edu__h mono">Continuous learning · 2020 – present</h3>
-            <ul class="chips" role="list"><li class="chip">The Odin Project: Full Stack JS</li><li class="chip">Anthropic Academy: Claude API, MCP, Claude Code</li><li class="chip">DeepLearning.AI: Prompt Eng., LangChain, Multi-Agent</li><li class="chip">Hugging Face: LLM Course</li><li class="chip">Udemy: React, Next.js, Python DS/ML, Git</li></ul>
-          </div>
-
-          <div class="edu__list" data-reveal>
-            <h3 class="edu__h mono">Licences</h3>
-            <ul class="chips" role="list"><li class="chip">Overhead Crane Operator</li><li class="chip">Forklift</li><li class="chip">Transport Canada RPAS: Basic &amp; Advanced</li><li class="chip">Ontario G</li></ul>
-            <h3 class="edu__h mono">Languages</h3>
-            <dl class="rows rows--compact">
-              <div><dt>English</dt><dd>Native</dd></div>
-              <div><dt>Portuguese</dt><dd>Fluent</dd></div>
-              <div><dt>Italian</dt><dd>Conversational</dd></div>
-              <div><dt>Spanish</dt><dd>Conversational</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ M30 CONTACT ============ -->
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact__panel" data-reveal>
-          <span class="code-label">M30 Cycle complete</span>
-          <h2 id="contact-title">Let's build something precise.</h2>
-          <p class="contact__sub">Open to new roles in CNC programming, CAD/CAM and AI-driven manufacturing. Based in Toronto and willing to travel. Email is the fastest way to reach me.</p>
-          <div class="contact__actions">
-            <a class="btn btn--primary btn--lg" href="mailto:yurihlebanja@gmail.com">yurihlebanja@gmail.com</a>
-            <button class="btn btn--lg" type="button" data-copy="yurihlebanja@gmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-              Copy email
-            </button>
-          </div>
-          <ul class="contact__links" role="list">
-            <li><a href="https://www.linkedin.com/in/yurihlebanja/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://github.com/yurihtal" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span class="mono">© <span data-year>2026</span> Yuri Hlebanja · Toronto, ON</span>
-      <span class="mono">M30 · END OF PROGRAM</span>
+<main id="main" tabindex="-1">
+  <section class="about" id="about">
+    <h2>About me</h2>
+    <div>
+      <p class="big">I like finding out why something isn’t working, fixing it, and writing down how so the next person doesn’t start from zero.</p>
+      <p>Over the years I’ve run warehouse operations, managed construction projects, worked in design and manufacturing, and built websites and software. The jobs look different, but the work is the same: understand the problem, plan it properly and see it through.</p>
+      <p>I speak <b>English</b> and <b>Portuguese</b> fluently, and I can hold a conversation in <b>Italian</b> and <b>Spanish</b>. I also know some <b>French</b>, which I’m currently studying on my own.</p>
     </div>
-  </footer>
+  </section>
 
-  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <section class="skills" id="skills">
+    <h2>Key skills</h2>
+    <ul>
+      <li>Customer service</li>
+      <li>Sales</li>
+      <li>Operations and inventory</li>
+      <li>Project management</li>
+      <li>Training people</li>
+      <li>Troubleshooting</li>
+      <li>Writing manuals and guides</li>
+      <li>Web and software development</li>
+    </ul>
+  </section>
+
+  <section class="study" id="education">
+    <h2>Education</h2>
+    <ol>
+      <li class="next"><time>Starts February 2027</time><h3>Cloud Computing and Application</h3><p>Metro College of Technology, evenings and Saturdays</p></li>
+      <li><time>2026</time><h3>CNC and Mastercam Technology, Diploma with Honours</h3><p>Metro College of Technology</p></li>
+      <li><time>2018</time><h3>Mechanical Engineering Technology &amp; Design</h3><p>George Brown College</p></li>
+      <li><time>2015</time><h3>Medical Physics</h3><p>Ryerson University, now Toronto Metropolitan University</p></li>
+    </ol>
+  </section>
+
+  <section class="certs" id="certifications">
+    <h2>Certifications and licences</h2>
+    <ul>
+      <li><b>AWS Certified Solutions Architect, Associate</b>In progress</li>
+      <li><b>Drone pilot, Basic and Advanced</b>Transport Canada RPAS</li>
+      <li><b>Overhead crane operator</b>Licensed</li>
+      <li><b>Forklift operator</b>Licensed</li>
+      <li><b>Driver’s licence</b>Ontario, class G</li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let’s talk about your role</h2>
+    <p>Tell me what you’re working on, and ask me for work samples that fit your role.</p>
+    <p class="acts"><a class="btn light" href="mailto:yurihlebanja@gmail.com">yurihlebanja@gmail.com</a><a class="btn line" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a></p>
+    <small>© 2026 Yuri Hlebanja, Toronto</small>
+  </section>
+</main>
 </body>
 </html>
