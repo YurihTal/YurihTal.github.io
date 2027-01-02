@@ -3,112 +3,172 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yuri Hlebanja</title>
-  <meta name="description" content="Yuri Hlebanja, Toronto. About me, key skills, education, certifications and how to reach me." />
+  <title>Yuri Hlebanja | Account Manager, Toronto</title>
+  <meta name="description" content="Yuri Hlebanja, account manager in Toronto. B2B and public sales in stone, building products and construction, with 5+ years of retail sales and customer service." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://yurihtal.github.io/" />
-  <meta property="og:title" content="Yuri Hlebanja" />
-  <meta property="og:description" content="About me, key skills, education, certifications and how to reach me." />
-  <meta property="og:image" content="https://yurihtal.github.io/img/og-home.jpg" />
+  <meta property="og:title" content="Yuri Hlebanja | Account Manager, Toronto" />
+  <meta property="og:description" content="B2B and public sales, customer service and account management." />
+  <meta property="og:image" content="https://yurihtal.github.io/img/og-home.jpg?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Yuri Hlebanja above a drawing of the Toronto skyline and lake." />
+  <meta property="og:image:alt" content="Yuri Hlebanja, Account Manager, above the Toronto skyline at dusk." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#F7C59B" />
+  <meta name="theme-color" content="#0E1B2E" />
   <link rel="canonical" href="https://yurihtal.github.io/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317364F'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='white'%3EYH%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1B2E'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='serif' font-size='14' fill='%23D2AE6D'%3EYH%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" />
-  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" />
+  <link rel="preload" as="image" href="img/home/dusk-2400.webp" media="(min-width: 601px)" />
+  <link rel="preload" as="image" href="img/home/dusk-tall.webp" media="(max-width: 600px)" />
+  <link rel="stylesheet" href="css/home.css?v=20270102" />
+  <script>
+    /* Motion is opt-in: only when allowed, and undone if js/home.js never arrives. */
+    (function (d) {
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('anim');
+      setTimeout(function () { if (!d.classList.contains('ready')) d.classList.remove('anim'); }, 2500);
+    })(document.documentElement);
+  </script>
+  <script src="js/home.js?v=20270102" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="hero">
-  <nav aria-label="Page sections"><a href="#about">About me</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
-  <div class="intro">
-    <h1>Yuri Hlebanja</h1>
-    <p>I’m a hands-on problem solver in Toronto, with a background in engineering, operations and software.</p>
-    <p class="acts"><a class="btn main" href="mailto:yurihlebanja@gmail.com">Email me</a><a class="btn" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a></p>
-  </div>
-  <svg class="city" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of the Toronto skyline across the lake at sunrise">
-    <defs>
-      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A27C"/><stop offset=".35" stop-color="#3F6E8C"/><stop offset="1" stop-color="#17364F"/></linearGradient>
-      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3DC"/><stop offset="1" stop-color="#FFD9A6"/></linearGradient>
-    </defs>
-    <circle cx="1130" cy="300" r="120" fill="url(#sun)"/>
-    <path fill="#E3A488" d="M0 392V318h60v-26h54v40h48v-62h62v48h40v-30h70v52h58v-84h44v60h64v-34h50v46h70v-70h52v58h60v-28h56v44h66v-60h60v36h70v-54h48v62h64v-40h56v54h60v-72h54v50h74v-30h50v44h70v-36h56v50h60v-24h50v98z"/>
-    <path fill="#A9736F" d="M120 400v-66h46v-44h40v32h36v-78h52v60h30v-36h48v50h34v-100h44v-14h10v14h6v92h38v-52h50v40h36v-84h42v70h40V276h46v54h34v-92h50v72h40v-48h44v66h34v-88h52v60h42v-32h46v48h40v-66h40v90h50v-44h44v70z"/>
-    <!-- CN Tower -->
-    <g>
-      <path fill="#17364F" d="M729 46h2l3 74h-8zM722 120h16l3 26h-22zM700 160q0-14 14-14h32q14 0 14 14l-6 14h-48zM719 174h22l6 130 12 100h-58l12-100z"/>
-      <path fill="#2F5874" d="M730 174h11l6 130 12 100h-29zM730 146h16q14 0 14 14l-6 14h-24z"/>
-    </g>
-    <!-- domed stadium -->
-    <path fill="#28506B" d="M560 404v-26q8-54 74-54t74 54v26z"/><path fill="none" stroke="#4A7894" stroke-width="3" d="M566 372q68-34 136 0M590 344q44-18 88 0"/>
-    <path fill="#28506B" d="M250 404V262h50v142zM320 404V206h58v198zM400 404V286h70v118zM486 404v-92h54v92zM790 404V230h56v174zM860 404V176h20v-16h22v16h20v228zM940 404V250h64v154zM1018 404V206h50v198zM1084 404V300h76v104zM1176 404V268h52v136zM1244 404v-80h84v80z"/>
-    <path fill="#17364F" d="M300 404V262h-14v142zM378 404V206h-18v198zM470 404V286h-20v118zM846 404V230h-16v174zM922 404V176h-16v228zM1004 404V250h-18v154zM1068 404V206h-14v198zM1160 404V300h-22v104zM1228 404V268h-16v136z"/>
-    <path fill="#FFD9A6" d="M332 226h8v8h-8zm14 24h8v8h-8zm-14 40h8v8h-8zm84 20h8v8h-8zm16 28h8v8h-8zM872 200h8v8h-8zm14 32h8v8h-8zm-14 46h8v8h-8zm82-10h8v8h-8zm16 40h8v8h-8zm62-74h8v8h-8zm0 48h8v8h-8zm66 60h8v8h-8zm22-20h8v8h-8zm74-30h8v8h-8zM804 252h8v8h-8zm12 44h8v8h-8zM500 336h8v8h-8zm20 24h8v8h-8zM264 290h8v8h-8zm0 50h8v8h-8z"/>
-    <path fill="#17364F" d="M0 404q40-22 90-12 40-22 84 0 40-14 76 12h1120q40-24 84-8 44-18 84 2 32-10 62 6v8H0z"/>
-    <path fill="url(#lake)" d="M0 408h1600v112H0z"/>
-    <path fill="#FFE3BD" opacity=".75" d="M1050 416h160l-14 5h-132zM1078 430h108l-10 5h-90zM1064 446h134l-16 5h-104zM1096 464h72l-8 5h-56zM1084 484h98l-10 5h-78z"/>
-    <path fill="#F7D3B0" opacity=".3" d="M120 432h150l-20 4H140zM420 452h190l-24 4H444zM700 436h90l-10 4h-70zM820 474h150l-16 4H836zM1300 440h180l-20 4h-140zM240 486h130l-14 4H254z"/>
-    <!-- sailboat -->
-    <path fill="#fff" d="M420 380v66h-40zM426 392v54h30z"/><path fill="#0E2436" d="M368 450h100l-14 16h-72z"/>
-  </svg>
+<header class="bar" id="top">
+  <a class="brand" href="#top">Yuri Hlebanja</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Page sections">
+    <a href="#accounts">Accounts</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn brass small" href="mailto:yurihlebanja@gmail.com">Email me</a>
+  <span class="meter" aria-hidden="true"></span>
 </header>
 
-<main id="main" tabindex="-1">
-  <section class="about" id="about">
-    <h2>About me</h2>
+<!-- The name sits between two copies of the photo: the full picture behind it, the cut-out city in front. -->
+<div class="hero">
+  <div class="photo sky" role="img" aria-label="The Toronto skyline at dusk, seen across the lake from the Toronto Islands"></div>
+  <h1><span>Yuri Hlebanja</span></h1>
+  <div class="photo city" aria-hidden="true"></div>
+  <div class="pitch">
     <div>
-      <p class="big">I like finding out why something isn’t working, fixing it, and writing down how so the next person doesn’t start from zero.</p>
-      <p>Over the years I’ve run warehouse operations, managed construction projects, worked in design and manufacturing, and built websites and software. The jobs look different, but the work is the same: understand the problem, plan it properly and see it through.</p>
-      <p>I speak <b>English</b> and <b>Portuguese</b> fluently, and I can hold a conversation in <b>Italian</b> and <b>Spanish</b>. I also know some <b>French</b>, which I’m currently studying on my own.</p>
+      <p class="role">Account Manager <i>B2B &amp; public sales</i></p>
+      <p class="lede">I build client relationships, present the product, price the project, close the sale and stay on until it’s delivered.</p>
     </div>
+    <p class="acts"><a class="btn brass" href="mailto:yurihlebanja@gmail.com">Email me</a><a class="btn ghost" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a></p>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+  <section class="statement" id="about">
+    <h2 class="eyebrow">About me</h2>
+    <p class="big" data-words>I stay with a client from the first conversation until the job is delivered, and I’m still the one they call when something needs sorting out.</p>
+    <p class="after" data-reveal>I’ve also run warehouse operations, managed construction projects, worked in design and manufacturing, and built websites and software. For a client, that means I understand the product, the schedule and what delivery takes.</p>
+    <ul class="facts">
+      <li data-reveal><b><span data-count="5">5</span>+</b>years of retail sales and customer service</li>
+      <li data-reveal><b><span data-count="4">4</span></b>languages I serve clients in</li>
+      <li data-reveal><b><span data-count="1">1</span></b>point of contact, from first estimate to final fix</li>
+    </ul>
+  </section>
+
+  <section class="route dark" id="accounts">
+    <div class="route-head">
+      <p class="eyebrow">Account management</p>
+      <h2>How I look after an account</h2>
+      <p>Five stops, from the first call to the last loose end. This is the work I did at Better Marble, Xavante and Apoena.</p>
+      <p class="counter" aria-hidden="true"><b data-step>01</b> / 05</p>
+    </div>
+    <ol class="stops">
+      <li><h3>Find the opportunity</h3><p>Account plans and acquisition strategies aimed at new business, revenue and sales targets.</p></li>
+      <li><h3>Put it in their hands</h3><p>Presentations and marketing for new product lines, with samples taken to shops, designers and clients.</p></li>
+      <li><h3>Price it properly</h3><p>Project estimates, price lists and sales projections, backed by market and competitor research.</p></li>
+      <li><h3>Close</h3><p>Negotiation and closing, once the client has the right material for the job.</p></li>
+      <li><h3>Stay until it’s done</h3><p>Suppliers, drivers and internal teams coordinated on delivery, damage documented, claims filed, and one person to call until it’s settled.</p></li>
+    </ol>
+  </section>
+
+  <section class="work" id="experience">
+    <h2>Sales and account experience</h2>
+    <article class="flag dark" data-reveal>
+      <div>
+        <p class="when">October 2024 – 2025</p>
+        <h3>Account Manager, B2B &amp; Public Sales</h3>
+        <p class="where">Better Marble · Toronto</p>
+        <p class="note">Joined in 2023 as Warehouse Manager and moved into account management, so I already knew the delivery side.</p>
+      </div>
+      <ul>
+        <li>Managed a portfolio of key accounts, selling stone and composites to fabricators, shops, designers and the public.</li>
+        <li>Main contact for all fabricators in the northern territory, answering inquiries and resolving issues.</li>
+        <li>Developed account plans and acquisition strategies to win new business, grow revenue and meet sales targets.</li>
+        <li>Led presentations and marketing for new product lines.</li>
+        <li>Coordinated suppliers, drivers and internal teams on deliveries; documented damaged material and filed claims.</li>
+      </ul>
+    </article>
+    <ol class="roles">
+      <li data-reveal><p class="when">June – November 2026</p><div><h3>Business Development Administrator</h3><p class="where">Xavante · Toronto</p><p>Led client outreach, presented decking, pergolas, fencing and outdoor furniture, negotiated and closed sales. Built price lists and projections, launched the website and social media, and hosted contractor training.</p></div></li>
+      <li data-reveal><p class="when">2021 – 2023</p><div><h3>Sales &amp; Project Manager</h3><p class="where">Apoena Development · Toronto</p><p>Scoped residential and commercial projects with clients and estimated costs. Acted as the client’s contact from first estimate through deficiency resolution, scheduling trades and subcontractors.</p></div></li>
+      <li data-reveal><p class="when">5+ years</p><div><h3>Retail sales and customer service</h3><p class="where">Farm Boy · Nortown · Longo’s</p><p>Meat and seafood manager, and customer service clerk. Sold to and served customers face to face every day; as a manager, used sales reports to set goals and led staff meetings.</p></div></li>
+    </ol>
   </section>
 
   <section class="skills" id="skills">
     <h2>Key skills</h2>
+    <div class="groups">
+      <div data-reveal><h3>Accounts and sales</h3><ul><li>Key account management</li><li>B2B and public sales</li><li>Account acquisition</li><li>Product presentations</li><li>Negotiation and closing</li></ul></div>
+      <div data-reveal><h3>Customer service</h3><ul><li>Needs assessment</li><li>Complaint resolution</li><li>Order and delivery follow-up</li><li>Customer and contractor training</li></ul></div>
+      <div data-reveal><h3>Pricing and planning</h3><ul><li>Project estimating</li><li>Price lists</li><li>Sales projections and reports</li><li>Market and competitor research</li></ul></div>
+      <div data-reveal><h3>Also useful</h3><ul><li>Operations and inventory</li><li>Project management</li><li>Excel, Notion and Shopify</li><li>Web and software development</li><li>Writing manuals and guides</li></ul></div>
+    </div>
+  </section>
+
+  <section class="languages dark" id="languages">
+    <h2>Five ways to say hello</h2>
     <ul>
-      <li>Customer service</li>
-      <li>Sales</li>
-      <li>Operations and inventory</li>
-      <li>Project management</li>
-      <li>Training people</li>
-      <li>Troubleshooting</li>
-      <li>Writing manuals and guides</li>
-      <li>Web and software development</li>
+      <li data-reveal><b lang="en">Hello</b><span>English</span>Fluent</li>
+      <li data-reveal><b lang="pt">Olá</b><span>Portuguese</span>Fluent</li>
+      <li data-reveal><b lang="it">Ciao</b><span>Italian</span>Conversational</li>
+      <li data-reveal><b lang="es">Hola</b><span>Spanish</span>Conversational</li>
+      <li data-reveal><b lang="fr">Bonjour</b><span>French</span>Some, studying on my own</li>
     </ul>
   </section>
 
   <section class="study" id="education">
-    <h2>Education</h2>
-    <ol>
-      <li class="next"><time>Starts February 2027</time><h3>Cloud Computing and Application</h3><p>Metro College of Technology, evenings and Saturdays</p></li>
-      <li><time>2026</time><h3>CNC and Mastercam Technology, Diploma with Honours</h3><p>Metro College of Technology</p></li>
-      <li><time>2018</time><h3>Mechanical Engineering Technology &amp; Design</h3><p>George Brown College</p></li>
-      <li><time>2015</time><h3>Medical Physics</h3><p>Ryerson University, now Toronto Metropolitan University</p></li>
-    </ol>
+    <div>
+      <h2>Education</h2>
+      <ol>
+        <li data-reveal><p class="when">Starts February 2027</p><h3>Cloud Computing and Application</h3><p>Metro College of Technology, evenings and Saturdays</p></li>
+        <li data-reveal><p class="when">2026</p><h3>CNC and Mastercam Technology, Diploma with Honours</h3><p>Metro College of Technology</p></li>
+        <li data-reveal><p class="when">2018</p><h3>Mechanical Engineering Technology &amp; Design</h3><p>George Brown College</p></li>
+        <li data-reveal><p class="when">2015</p><h3>Medical Physics</h3><p>Ryerson University, now Toronto Metropolitan University</p></li>
+      </ol>
+    </div>
+    <div id="certifications">
+      <h2>Certifications and licences</h2>
+      <ul>
+        <li data-reveal><b>Driver’s licence</b>Ontario, class G</li>
+        <li data-reveal><b>Forklift operator</b>Licensed</li>
+        <li data-reveal><b>Overhead crane operator</b>Licensed</li>
+        <li data-reveal><b>Drone pilot, Basic and Advanced</b>Transport Canada RPAS</li>
+        <li data-reveal><b>AWS Certified Solutions Architect, Associate</b>In progress</li>
+      </ul>
+    </div>
   </section>
 
-  <section class="certs" id="certifications">
-    <h2>Certifications and licences</h2>
-    <ul>
-      <li><b>AWS Certified Solutions Architect, Associate</b>In progress</li>
-      <li><b>Drone pilot, Basic and Advanced</b>Transport Canada RPAS</li>
-      <li><b>Overhead crane operator</b>Licensed</li>
-      <li><b>Forklift operator</b>Licensed</li>
-      <li><b>Driver’s licence</b>Ontario, class G</li>
-    </ul>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2>Let’s talk about your role</h2>
-    <p>Tell me what you’re working on, and ask me for work samples that fit your role.</p>
-    <p class="acts"><a class="btn light" href="mailto:yurihlebanja@gmail.com">yurihlebanja@gmail.com</a><a class="btn line" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a></p>
-    <small>© 2026 Yuri Hlebanja, Toronto</small>
+  <section class="contact dark" id="contact">
+    <h2>Let’s talk about your accounts</h2>
+    <p class="lede">Tell me what you sell and who you sell it to, and I’ll tell you how I’d look after them.</p>
+    <p class="acts"><a class="btn brass" href="mailto:yurihlebanja@gmail.com">yurihlebanja@gmail.com</a><a class="btn ghost" href="https://calendly.com/yurihlebanja/quickchat" target="_blank" rel="noopener">Book a quick call</a><button class="btn ghost" type="button" data-copy="yurihlebanja@gmail.com">Copy email</button></p>
+    <p class="status" role="status"></p>
+    <footer>
+      <p>© 2027 Yuri Hlebanja, Toronto</p>
+      <p>Skyline photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg">Jchmrt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped, resized and cut out.</p>
+    </footer>
   </section>
 </main>
 </body>
